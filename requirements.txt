@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+psycopg2-binary
+sqlalchemy
+pydantic
+alembic
+python-dotenv
+pytest
+typing_extensions
+starlette
